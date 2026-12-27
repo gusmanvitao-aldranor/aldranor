@@ -1,0 +1,15 @@
+{"musica":"cordas","minimo":62,"destaques":["nome","grade"],"cenas":[
+{"img":"01.png","mov":"aproxima","foco":[0.5,0.45],"fala":"Eles chegaram em Aldranor de mãos dadas. Antes da meia-noite, uma letra separou os dois.","golpes":[{"tipo":"tremor","em":"letra"}],"sons":[{"som":"boom","em":"letra"}],"ambientes":["vento"]},
+{"img":"02.png","mov":"sobe","fala":"Desde que o rei morreu, o reino tem dois donos. Íria manda em Aldrava. Noro manda em Norvão.","titulo":{"linhas":[["EPISÓDIO",30],["2",56]]},"sons":[{"som":"tambor","em":"Íria"},{"som":"tambor","em":"Noro"}],"ambientes":["fogo"]},
+{"img":"03.png","mov":"afasta","fala":"Só que a guerra levou quase todo mundo. Sobraram seis pessoas e centenas de casas vazias.","ambientes":["vento"],"efeitos":["neblina"]},
+{"img":"04.png","mov":"sobe","fala":"Até que, numa manhã de neblina, apareceu gente na estrada.","efeitos":["neblina"],"sons":[{"som":"trompa","em":"estrada"}],"ambientes":["floresta","passos"]},
+{"img":"05.png","mov":"aproxima","foco":[0.5,0.7],"fala":"Bento guardava um lado do portão. Runa guardava o outro. E, antes de deixar alguém entrar, os dois perguntavam: qual é o seu nome?","sons":[{"som":"papel","em":"perguntavam"}],"ambientes":["multidao"]},
+{"img":"06.png","mov":"afasta","fala":"Da letra A até a letra I, o caminho era Aldrava. Da letra J até a letra Z, Norvão. Ninguém podia escolher.","sons":[{"som":"sino","em":"Ninguém"}],"ambientes":["passos"]},
+{"img":"07.png","mov":"aproxima","foco":[0.5,0.55],"fala":"Então chegou a vez deles. Ela se chamava Ana. Ele se chamava Jonas.","sons":[{"som":"coracao","em":"Jonas"}],"ambientes":["vento"],"volume":0.7},
+{"img":"08.png","mov":"sobe","fala":"Jonas implorou para trocar de nome. Bento olhou para Íria. Runa olhou para Noro. Bastava um dos irmãos dizer sim. Nenhum disse.","depois":0.9,"sons":[{"som":"suspiro","em":"Nenhum"}],"ambientes":["vento"],"volume":0.6},
+{"img":"09.png","mov":"aproxima","foco":[0.5,0.42],"fala":"À meia-noite, a grade caiu entre os dois.","golpes":[{"tipo":"tremor","em":"caiu","forca":1.4}],"sons":[{"som":"porta","em":"caiu"},{"som":"corrente","em":"grade"}],"ambientes":["vento"]},
+{"img":"10.png","mov":"aproxima","foco":[0.55,0.35],"fala":"Jonas gritou que ia voltar para buscar ela. Nem que precisasse derrubar aquele muro inteiro.","sons":[{"som":"timbal","em":"muro"}],"ambientes":["vento"]},
+{"img":"11.png","mov":"aproxima","foco":[0.45,0.45],"fala":"Ana não respondeu. Só colocou a mão na barriga. Ele ainda não sabia.","depois":1.0,"sons":[{"som":"coracao","em":"barriga"}],"ambientes":["fogo"],"volume":0.6},
+{"img":"12.png","mov":"aproxima","foco":[0.5,0.75],"antes":0.5,"fala":"E, debaixo do trono, as batidas pararam. Como se alguém estivesse escutando.","efeitos":["poeira"],"sons":[{"som":"batida","em":0.1},{"som":"sussurro","em":"escutando"}],"ambientes":["masmorra"],"volume":0.5},
+{"img":"13.png","mov":"afasta","fala":"E agora, o que o Jonas faz? Comenta a sua ideia. As melhores entram na história.","depois":0.9,"sons":[{"som":"boom","em":"Jonas"}],"ambientes":["vento"],"saida":"preto"}
+]}
