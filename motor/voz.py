@@ -19,7 +19,7 @@ class Ouvido:
         import librosa
         a,_=librosa.load(f,sr=16000);S=s.texto(a);t=' '.join(x.text.strip() for x in S);r=difflib.SequenceMatcher(None,limpo(fala),limpo(t),autojunk=False).ratio();m=len(a)//2
         b=s.brasil(a);p=min(s.brasil(a[:max(m,32000)]),s.brasil(a[-max(m,32000):]));lp=sum(x.avg_logprob for x in S)/max(1,len(S))
-        return dict(texto=t,igual=round(r,3),br=round(b,2),br_min=round(p,2),nota=r+.06*lp+.05*p-(1 if b<.8 else 0))
+        return dict(texto=t,igual=round(r,3),br=round(b,2),br_min=round(p,2),nota=r+.06*lp+.08*p-(1 if b<.8 else 0))
 def grava(falas,saida,nomes):
     os.makedirs(saida+'/t',exist_ok=True);falta=[k for k in falas if not os.path.exists(f'{saida}/{k}.wav')];boa={}
     if falta:
@@ -33,7 +33,7 @@ def grava(falas,saida,nomes):
                 f=f'{saida}/t/{k}_{se}.wav';sf.write(f,w[0],sr);g=f[:-4]+'r.wav';subprocess.run(['ffmpeg','-y','-loglevel','error','-i',f,'-af',f'atempo={RITMO}',g],check=True)
                 n=o.nota(g,falas[k]);n['f']=g;print('voz',k,'tomada',i+1,'igual',n['igual'],'BR',n['br'],n['texto'],flush=True)
                 if k not in boa or n['nota']>boa[k]['nota']:boa[k]=n
-                if boa[k]['igual']>=.985 and boa[k]['br']>=.9:falta.remove(k)
+                if boa[k]['igual']>=(.995 if i<3 else .985) and boa[k]['br']>=.9 and boa[k]['br_min']>=(.5 if i<4 else 0):falta.remove(k)
             if not falta or (i>=3 and all(boa[k]['igual']>=.95 and boa[k]['br']>=.8 for k in falta)):break
         for k,n in boa.items():os.replace(n['f'],f'{saida}/{k}.wav')
         del m,o;gc.collect()

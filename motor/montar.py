@@ -1,5 +1,5 @@
 """python motor/montar.py episodios/ep03  ->  episodios/ep03/saida/video.mp4"""
-import sys,os,json,subprocess,math,glob,numpy as np
+import sys,os,json,shutil,subprocess,math,glob,numpy as np
 from concurrent.futures import ProcessPoolExecutor
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 import voz,som
@@ -66,7 +66,7 @@ def cena(a):
     for i in range(n):q.stdin.write(quadro(c,im,fogo,i/FPS,cores).tobytes())
     q.stdin.close();assert q.wait()==0;os.replace(o+'.tmp.mp4',o);print('cena',c['k'],round(n/30,1),'s',flush=True);return o
 def main():
-    p=sys.argv[1].rstrip('/');R=json.load(open(f'{p}/roteiro.json'));confere(p,R)
+    p=sys.argv[1].rstrip('/');os.makedirs(f'{p}/artes',exist_ok=True);[shutil.copy(f,f'{p}/artes/') for f in sorted(glob.glob(f'entrada/{os.path.basename(p)}/*.png'))];R=json.load(open(f'{p}/roteiro.json'));confere(p,R)
     if '--confere' in sys.argv:return print('roteiro ok')
     os.makedirs(f'{p}/saida',exist_ok=True);F={str(i):c['fala'] for i,c in enumerate(R['cenas'],1) if c.get('fala')};nomes=list(CORES)+R.get('nomes',[]);cores={**{x:AM for x in R.get('destaques',[])},**CORES}
     b=voz.grava(F,f'{p}/voz',nomes);T=voz.apara(F,f'{p}/voz',nomes);L,tot=plano(R,T);print('duracao',round(tot,1),flush=True)
