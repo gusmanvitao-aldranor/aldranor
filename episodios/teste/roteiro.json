@@ -1,0 +1,1 @@
+{"minimo":5,"musica":"sombria","cenas":[{"img":"trono.png","mov":"aproxima","fala":"Ninguém em Aldranor dormiu naquela noite.","golpes":[{"tipo":"tremor","em":"dormiu"}],"sons":[{"som":"boom","em":"dormiu"}]},{"img":"janelas.png","mov":"esquerda","fala":"Noro encostou o ouvido na parede. E alguém respondeu do outro lado.","saida":"preto"}]}

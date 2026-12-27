@@ -1,0 +1,42 @@
+# Origem dos sons
+
+Todos em dominio publico (CC0).
+
+- batida: Freesound 879272
+- batida2: Freesound 669719
+- pedra: Freesound 513694
+- impacto: Freesound 703247
+- boom: Freesound 879283
+- boom2: SFXMint cinematic-boom-01
+- tambor: Freesound 347126
+- timbal: Freesound 373935
+- grave: Freesound 369394
+- sino: Freesound 554655
+- trovao: Freesound 234736
+- porta: Freesound 880543
+- portao: Freesound 336888
+- corrente: Freesound 625445
+- racha: Freesound 518731
+- desaba: Freesound 675741
+- espada: Freesound 471095
+- trompa: Freesound 512490
+- suspiro: Freesound 146769
+- sussurro: Freesound 193812
+- coracao: Freesound 249716
+- subida: Freesound 877966
+- papel: SFXMint scroll-unroll-01
+- rangido: SFXMint horror-creak-17
+- flecha: SFXMint arrow-flyby-01
+- fogo_pega: SFXMint fire-electric-whoosh-flame-36
+- amb_vento: Freesound 620614
+- amb_chuva: Freesound 432237
+- amb_fogo: Freesound 483323
+- amb_floresta: Freesound 275989
+- amb_multidao: SFXMint busy-market-crowd-murmur-walla-01
+- amb_passos: Freesound 473792
+- amb_batalha: Freesound 175951
+- amb_masmorra: Freesound 516566
+- amb_obra: Freesound 841053
+- musica cordas: Freesound 609657
+- musica tensa: Freesound 610534
+- musica sombria: Freesound 507741

@@ -1,0 +1,34 @@
+name: Montar episodio
+on:
+  push:
+    branches: [main]
+    paths: ['episodios/*/roteiro.json']
+  workflow_dispatch:
+    inputs:
+      ep: {description: 'Pasta do episodio, ex: ep03', required: true}
+permissions: {contents: write}
+concurrency: {group: montar, cancel-in-progress: false}
+jobs:
+  montar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 2}
+      - id: ep
+        env: {PEDIDO: '${{ inputs.ep }}'}
+        run: |
+          ep="$PEDIDO"
+          [ -n "$ep" ] || ep=$(git diff --name-only HEAD~1 HEAD -- 'episodios/*/roteiro.json' | head -1 | cut -d/ -f2)
+          [[ "$ep" =~ ^[a-z0-9-]+$ ]] || { echo "episodio invalido: $ep"; exit 1; }
+          echo "ep=$ep" >> "$GITHUB_OUTPUT"
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12', cache: pip}
+      - uses: actions/cache@v4
+        with: {path: ~/.cache/huggingface, key: modelos-v1}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg sox >/dev/null && pip install -q -r requirements.txt
+      - run: python motor/montar.py "episodios/${{ steps.ep.outputs.ep }}"
+      - env: {GH_TOKEN: '${{ github.token }}', EP: '${{ steps.ep.outputs.ep }}'}
+        run: |
+          gh release view "$EP" >/dev/null 2>&1 || gh release create "$EP" --title "$EP" --notes "Video montado automaticamente."
+          cd "episodios/$EP/saida" && gh release upload "$EP" video.mp4 folha.jpg relatorio.json --clobber
