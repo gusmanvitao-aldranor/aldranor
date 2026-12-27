@@ -24,7 +24,7 @@ O ChatGPT abre `pedidos/atual.md`, gera e salva em `entrada/<ep>/`.
 Começa sozinha no GitHub quando a última imagem chega. O resultado sai em *Releases*, com o nome do episódio.
 
 ## Etapa 4: conferir e postar (perto das 20h)
-1. **Episódio de hoje para postar:** o mais antigo em `pronto`. Agendar para as 21h10 de São Paulo.
+1. **Episódio de hoje para postar:** o mais antigo em `pronto`. Deixar o rascunho no vidIQ para as 21h10 de São Paulo e pedir o "pode postar". O vidIQ só aceita publicar depois que o dono vê o rascunho e aprova.
 2. **Episódio novo:** baixar `video.mp4`, `folha.jpg` e `relatorio.json` da Release. Só vira `pronto` se passar em tudo:
    - 1080x1920, com áudio, entre 62 e 110 segundos;
    - toda fala com `igual` de 0,95 ou mais e `br` de 0,9 ou mais, lendo também o texto ouvido para ver se mudou o sentido;

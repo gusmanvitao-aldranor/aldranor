@@ -1,4 +1,14 @@
 {
- "ep01": {"titulo": "O último suspiro", "status": "postado", "youtube": "E0zvPnBaQzU", "instagram": "https://www.instagram.com/reel/Dhd73j2BJcB/"},
- "ep02": {"titulo": "Qual é o seu nome?", "status": "pedido"}
+ "ep01": {
+  "titulo": "O último suspiro",
+  "status": "postado",
+  "youtube": "E0zvPnBaQzU",
+  "instagram": "https://www.instagram.com/reel/Dhd73j2BJcB/"
+ },
+ "ep02": {
+  "titulo": "Qual é o seu nome?",
+  "status": "pronto",
+  "rascunho_vidiq": "12b2f583-e02d-46df-b1b9-97c76de2a23a",
+  "planejado": "2026-12-28 21:10"
+ }
 }
