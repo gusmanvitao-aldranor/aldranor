@@ -1,8 +1,8 @@
 # Aldranor
 
-Montador automático da série **Aldranor**, um reino partido em dois.
+Série **Aldranor**, um reino partido em dois.
 
-Cada episódio é uma pasta em `episodios/` com um `roteiro.json` e as imagens em `artes/`. Quando o roteiro chega aqui, o GitHub grava a voz, anima as cenas, mistura o som e publica o vídeo pronto em *Releases*.
+Cada episódio é uma pasta em `episodios/`. O GitHub grava a narração; a animação é feita pelo Claude, cena por cena, com o que está em `animacao/`. Ver `ROTINA.md`.
 
 ## Roteiro
 

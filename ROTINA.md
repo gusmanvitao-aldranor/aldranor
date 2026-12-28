@@ -17,17 +17,27 @@ O episódio produzido hoje é postado **amanhã**. Assim, se uma etapa falhar, s
 5. Escrever `pedidos/atual.md` no modelo de `pedidos/ep02.md`, trocando o episódio, a pasta e a lista de imagens, mais uma cópia em `pedidos/<ep>.md`. Descrever cada personagem novo por completo. Dizer quem **não** aparece quando houver risco de confusão: figurantes não podem ser parecidos com os personagens principais.
 6. Conferir com `python motor/montar.py episodios/<ep> --confere`: nesta hora, só pode faltar imagem. Pôr o episódio como `pedido` em `estado.json`. Commit e push na `main`.
 
+Este push também liga a gravação da narração (`.github/workflows/narracao.yml`), que deixa `narracao.zip` na Release do episódio.
+
 ## Etapa 2: imagens (16h)
 O ChatGPT abre `pedidos/atual.md`, gera e salva em `entrada/<ep>/`.
 
-## Etapa 3: montagem
-Começa sozinha no GitHub quando a última imagem chega. O resultado sai em *Releases*, com o nome do episódio.
+## Etapa 3: animação, feita pelo Claude (perto das 17h)
+O dono da série não quer vídeo de receita pronta, com zoom em imagem parada. **Cada episódio é animado à mão, cena por cena, olhando cada arte.** Nunca usar `motor/montar.py` para o vídeo final.
 
-## Etapa 4: conferir e postar (perto das 20h)
+1. Preparar: `cp -rn animacao/. /home/claude/`, deixar o repositório em `/home/claude/aldranor`, instalar o que faltar (opencv, numpy, pillow, scipy, librosa, ffmpeg). Baixar `narracao.zip` para `ep/voz`.
+2. Olhar **todas** as imagens em tamanho grande, com grade de coordenadas. Se uma saiu com personagem trocado ou texto estranho, usar outra arte da série no lugar.
+3. Escrever `animacao/<ep>.py` a partir de `animacao/e2.py`, que é a referência de qualidade: funções de recorte e fundo (`recorta`, `camada`), olho piscando (`pisca`), chama, bandeira, respiração, lágrima, poeira, tremor, gente andando com nome. O tempo de cada ação vem da palavra falada (`w(cena, palavra)`).
+4. Mínimo por cena: um personagem ou objeto que se mexe de verdade, uma ação que acontece na palavra certa e um movimento de câmera com motivo. Cortes para o rosto de quem é citado. Nos momentos fortes, algo muda na tela (a grade cai, a cena racha, as luzes se apagam).
+5. Som feito cena a cena, no modelo de `animacao/e2som.py`.
+6. Conferir quadros de todas as cenas antes de renderizar tudo. Depois, renderizar com 2 processos, juntar, normalizar em -15 LUFS e conferir de novo.
+7. Guardar o código em `animacao/<ep>.py` e enviar o vídeo como `video.mp4` para a Release do episódio.
+
+## Etapa 4: conferir e postar (logo depois de animar)
 1. **Episódio de hoje para postar:** o mais antigo em `pronto`. Deixar o rascunho no vidIQ para as 21h10 de São Paulo e pedir o "pode postar". O vidIQ só aceita publicar depois que o dono vê o rascunho e aprova.
-2. **Episódio novo:** baixar `video.mp4`, `folha.jpg` e `relatorio.json` da Release. Só vira `pronto` se passar em tudo:
+2. **Episódio novo:** conferir o vídeo animado e o `relatorio.json` da narração. Só vira `pronto` se passar em tudo:
    - 1080x1920, com áudio, entre 62 e 110 segundos;
    - toda fala com `igual` de 0,95 ou mais e `br` de 0,9 ou mais, lendo também o texto ouvido para ver se mudou o sentido;
    - imagens certas em cada cena, sem texto estranho, sem personagem trocado e sem legenda cortada.
-3. Se uma imagem saiu errada, renomear não basta: apagar a imagem, explicar a correção em `pedidos/atual.md` e avisar. Se a voz falhou, rodar a montagem de novo.
+3. Se uma imagem saiu errada, renomear não basta: apagar a imagem, explicar a correção em `pedidos/atual.md` e avisar. Se a voz falhou, rodar a gravação de novo.
 4. Nunca postar episódio reprovado, nem o mesmo episódio duas vezes, nem fora de ordem.
