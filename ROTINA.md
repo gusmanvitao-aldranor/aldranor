@@ -31,7 +31,7 @@ O dono da série não quer vídeo de receita pronta, com zoom em imagem parada. 
 4. Mínimo por cena: um personagem ou objeto que se mexe de verdade, uma ação que acontece na palavra certa e um movimento de câmera com motivo. Cortes para o rosto de quem é citado. Nos momentos fortes, algo muda na tela (a grade cai, a cena racha, as luzes se apagam).
 5. Som feito cena a cena, no modelo de `animacao/e2som.py`.
 6. Conferir quadros de todas as cenas antes de renderizar tudo. Depois, renderizar com 2 processos, juntar, normalizar em -15 LUFS e conferir de novo.
-7. Guardar o código em `animacao/<ep>.py` e enviar o vídeo como `video.mp4` para a Release do episódio.
+7. Guardar o código em `animacao/<ep>.py`. O vídeo não vai para a Release (não há permissão): enviar para a biblioteca do vidIQ com `vidiq_video_upload` e `localFile`, rodando o comando que ele devolve, e guardar o `uploadId` em `estado.json` como `video_vidiq`. O vídeo antigo que está na Release do ep02 não deve ser usado.
 
 ## Etapa 4: conferir e postar (logo depois de animar)
 1. **Episódio de hoje para postar:** o mais antigo em `pronto`. Deixar o rascunho no vidIQ para as 21h10 de São Paulo e pedir o "pode postar". O vidIQ só aceita publicar depois que o dono vê o rascunho e aprova.
