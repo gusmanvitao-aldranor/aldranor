@@ -1,6 +1,6 @@
-# Pedido de imagens: episódio 2
+# Pedido de imagens: episódio 3
 
-Gere as **13 imagens** abaixo, uma de cada vez, e salve cada uma no repositório `gusmanvitao-aldranor/aldranor`, branch `main`, no caminho `entrada/ep02/`, com o nome indicado.
+Gere as **13 imagens** abaixo, uma de cada vez, e salve cada uma no repositório `gusmanvitao-aldranor/aldranor`, branch `main`, no caminho `entrada/ep03/`, com o nome indicado.
 
 ## Como trabalhar
 - Antes de tudo, veja o que já existe na pasta de destino. Se todas as imagens da lista já estiverem lá, não gere nada e termine.
@@ -16,22 +16,25 @@ Gere as **13 imagens** abaixo, uma de cada vez, e salve cada uma no repositório
 - Nenhum texto, letra, número, logotipo ou moldura.
 
 ## Personagens, iguais em todas as imagens
-- **Íria** e **Noro**: os dois primeiros de `referencias/personagens.png`.
-- Em `referencias/elenco.png`: em cima, **Bento** (barba, capa laranja) e **Tito** (barba, capa azul); no meio, **Dália** (coque, laranja) e **Runa** (trança loira, azul); embaixo, **Ana** (cabelo castanho curto, vestido laranja, avental creme, casaco marrom) e **Jonas** (cabelo preto curto, colete azul, mochila).
+- Em `referencias/personagens.png`: **Íria** (a primeira: cabelo ruivo com trança, tiara dourada, vestido laranja, capa vinho) e **Noro** (o segundo: cabelo preto, corte no olho, gola de pele cinza, roupa azul). O rei, terceiro da imagem, morreu e **não aparece**.
+- Em `referencias/elenco.png`: **Bento** (em cima, à esquerda: cabelo e barba castanhos, capa laranja), **Runa** (no meio, à direita: trança loira, capa azul, avental creme) e **Jonas** (embaixo, à direita: cabelo preto curto, barba rala, colete azul, mochila marrom).
+- **Tito, Dália e Ana não aparecem** neste episódio.
+- Figurantes não podem ser parecidos com os personagens principais: nada de cabelo ruivo, trança loira, capa laranja lisa, capa azul lisa ou homem barbudo de capa. Use gorros, xales e roupas remendadas, em marrom e cinza, com só um detalhe laranja ou azul.
+- O **muro** é igual em todas: muito alto, de pedra cinza-arroxeada, com neve em cima. As pedras são lisas, sem marca de ferramenta, sem porta e sem escada.
 
 ## Imagens
-1. `01.png`: close das mãos de Ana e Jonas dadas, vistos de costas, caminhando à noite para o portão do reino, pequeno ao fundo, com tocha laranja à esquerda e azul à direita.
-2. `02.png`: Íria à esquerda e Noro à direita, da cintura para cima, sérios, de costas um para o outro, com um muro de pedra entre eles. Bandeira laranja com chama atrás dela, bandeira azul com presa de lobo atrás dele.
-3. `03.png`: rua do reino vazia depois da guerra, casas de portas abertas e janelas apagadas, uma carroça quebrada, neblina baixa, um muro alto no fundo.
-4. `04.png`: estrada na floresta ao amanhecer, com neblina, e uma fila de viajantes com trouxas e lanternas chegando de longe. Torres do reino no fundo.
-5. `05.png`: portão aberto de manhã, Bento à esquerda e Runa à direita, cada um com um pergaminho enrolado aberto nas mãos, olhando desconfiados para quem olha a imagem.
-6. `06.png`: fila de viajantes vista de cima, separando-se em dois caminhos: um para a cidade de tochas laranja, à esquerda, e outro para a cidade de tochas azuis, à direita, com o muro no meio.
-7. `07.png`: Ana e Jonas de mãos dadas, de frente, parados diante do portão no fim da tarde, preocupados.
-8. `08.png`: Jonas ajoelhado, pequeno, embaixo; Íria e Noro no alto do muro, vistos de baixo, um de cada lado, em silêncio, virando o rosto.
-9. `09.png`: as mãos de Ana e Jonas esticadas uma para a outra, quase se tocando, com as barras de ferro da grade no meio. Noite.
-10. `10.png`: Jonas atrás da grade, agarrado às barras, gritando, com luz azul.
-11. `11.png`: Ana sozinha do lado laranja, à noite, olhando para baixo com a mão na barriga, com luz de tocha.
-12. `12.png`: salão do trono vazio e escuro, com uma rachadura no chão diante do trono e uma luz roxa fraca saindo dela.
-13. `13.png`: portão fechado à noite, visto de longe e de frente, com Ana pequena à esquerda e Jonas pequeno à direita, um de cada lado do muro.
+1. `01.png`: Jonas de noite, de lado, do lado azul, exausto, com uma marreta de cabo partido nas mãos, diante do muro enorme e intacto. Duas marretas quebradas no chão. Só Jonas na cena.
+2. `02.png`: o reino visto de cima, à noite, coberto de neve: casas com luz laranja fraca à esquerda, casas com luz azul fraca à direita, o muro no meio. Sem pessoas.
+3. `03.png`: praça de Aldrava na neve, luz laranja: uma fogueira pequena quase apagando e três moradores figurantes encolhidos, um deles tentando quebrar um galho grosso com as mãos. Nenhum machado na cena.
+4. `04.png`: ferraria de Norvão por dentro, escura e gelada, luz azul da lua: Runa sozinha diante da forja apagada, com gelo na bigorna, martelos e machados pendurados na parede, soprando as mãos para esquentar.
+5. `05.png`: o muro no meio, de cima a baixo. À esquerda, Íria de braços cruzados numa janela de luz laranja; à direita, Noro de braços cruzados numa janela de luz azul. Os dois com frio e orgulhosos, de costas um para o outro. Neve caindo.
+6. `06.png`: Bento sozinho, de madrugada, com uma lanterna numa mão e a outra mão encostada no muro, na neve, procurando. Perto da mão dele, uma fresta fina e vertical na pedra.
+7. `07.png`: close muito perto da fresta escura na pedra, com um olho escuro de mulher olhando através dela e um fio de cabelo loiro. Só o olho aparece, iluminado por luz de lanterna laranja.
+8. `08.png`: o muro visto em corte, bem no meio da imagem: Bento agachado à esquerda, com luz laranja, e Runa agachada à direita, com luz azul, cochichando um para o outro pela fresta. Só os dois.
+9. `09.png`: close na fresta, aberta o bastante para passar uma mão: a mão de Bento (manga laranja-marrom), vinda da esquerda, segura uma pinça com uma brasa acesa; a mão de Runa (manga creme), vinda da direita, entrega um machado pequeno. Os dedos quase se tocam. Sem rostos.
+10. `10.png`: os dois lados do muro à noite, com neve: à esquerda, uma fogueira alta com figurantes se aquecendo; à direita, a ferraria com a forja acesa e a chaminé soltando faíscas. Muitas janelas acesas dos dois lados.
+11. `11.png`: close de Bento de noite, assustado, com a lanterna levantada, iluminando a pedra lisa do muro com a palma da outra mão aberta sobre ela. Só Bento.
+12. `12.png`: Íria à esquerda e Noro à direita, no alto do muro, na neve, apontando o dedo um para o outro, com raiva. O muro liso ocupa toda a parte de baixo.
+13. `13.png`: o muro inteiro visto de baixo, gigantesco, sumindo nas nuvens de neve, com Bento bem pequeno à esquerda, com a lanterna, olhando para cima. Luz laranja à esquerda e azul à direita.
 
 No fim, diga quantas imagens foram salvas no GitHub.

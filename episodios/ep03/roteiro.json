@@ -1,0 +1,298 @@
+{
+ "musica": "tensa",
+ "minimo": 65,
+ "destaques": [
+  "muro",
+  "fresta"
+ ],
+ "cenas": [
+  {
+   "img": "01.png",
+   "mov": "aproxima",
+   "foco": [
+    0.55,
+    0.5
+   ],
+   "fala": "Jonas quebrou três marretas naquele muro. E o muro não ganhou nem um risco.",
+   "sons": [
+    {
+     "som": "impacto",
+     "em": "marretas"
+    },
+    {
+     "som": "boom",
+     "em": "risco"
+    }
+   ],
+   "ambientes": [
+    "vento"
+   ],
+   "golpes": [
+    {
+     "tipo": "tremor",
+     "em": "marretas"
+    }
+   ]
+  },
+  {
+   "img": "02.png",
+   "mov": "desce",
+   "fala": "Aí o inverno chegou. E o reino inteiro começou a congelar.",
+   "sons": [
+    {
+     "som": "sino",
+     "em": "inverno"
+    }
+   ],
+   "ambientes": [
+    "vento"
+   ],
+   "efeitos": [
+    "neve"
+   ],
+   "titulo": {
+    "linhas": [
+     [
+      "EPISÓDIO",
+      30
+     ],
+     [
+      "3",
+      56
+     ]
+    ]
+   }
+  },
+  {
+   "img": "03.png",
+   "mov": "aproxima",
+   "foco": [
+    0.45,
+    0.5
+   ],
+   "fala": "Aldrava ficou com o fogo, mas não tinha um machado para cortar lenha.",
+   "sons": [
+    {
+     "som": "tambor",
+     "em": "Aldrava"
+    }
+   ],
+   "ambientes": [
+    "fogo"
+   ],
+   "efeitos": [
+    "neve"
+   ]
+  },
+  {
+   "img": "04.png",
+   "mov": "aproxima",
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "fala": "Norvão ficou com o ferro, mas não tinha uma brasa para acender a forja.",
+   "sons": [
+    {
+     "som": "tambor",
+     "em": "Norvão"
+    }
+   ],
+   "ambientes": [
+    "vento"
+   ]
+  },
+  {
+   "img": "05.png",
+   "mov": "afasta",
+   "fala": "Era só um pedir ajuda ao outro. Íria disse que preferia congelar. Noro disse a mesma coisa.",
+   "sons": [
+    {
+     "som": "timbal",
+     "em": "congelar"
+    },
+    {
+     "som": "timbal",
+     "em": "mesma"
+    }
+   ],
+   "ambientes": [
+    "vento"
+   ],
+   "efeitos": [
+    "neve"
+   ]
+  },
+  {
+   "img": "06.png",
+   "mov": "direita",
+   "fala": "Então Bento, que era construtor, saiu de madrugada com uma lanterna. Passou a mão em cada pedra, até achar uma fresta.",
+   "sons": [
+    {
+     "som": "pedra",
+     "em": "fresta"
+    }
+   ],
+   "ambientes": [
+    "vento",
+    "passos"
+   ],
+   "efeitos": [
+    "neve"
+   ]
+  },
+  {
+   "img": "07.png",
+   "mov": "aproxima",
+   "foco": [
+    0.5,
+    0.45
+   ],
+   "fala": "Ele encostou o rosto. Do outro lado, um olho já estava olhando para ele.",
+   "sons": [
+    {
+     "som": "coracao",
+     "em": "olho"
+    }
+   ],
+   "ambientes": [
+    "vento"
+   ],
+   "volume": 0.5,
+   "depois": 0.9
+  },
+  {
+   "img": "08.png",
+   "mov": "afasta",
+   "fala": "Era Runa. Ela pediu uma brasa. Ele pediu um machado. Se alguém descobrisse, os dois seriam traidores.",
+   "sons": [
+    {
+     "som": "sussurro",
+     "em": "brasa"
+    },
+    {
+     "som": "boom",
+     "em": "traidores"
+    }
+   ],
+   "ambientes": [
+    "vento"
+   ],
+   "volume": 0.7
+  },
+  {
+   "img": "09.png",
+   "mov": "aproxima",
+   "foco": [
+    0.5,
+    0.48
+   ],
+   "fala": "A brasa passou. O machado passou. E, por um segundo, as mãos não se soltaram.",
+   "sons": [
+    {
+     "som": "fogo_pega",
+     "em": "brasa"
+    },
+    {
+     "som": "espada",
+     "em": "machado"
+    },
+    {
+     "som": "coracao",
+     "em": "mãos"
+    }
+   ],
+   "ambientes": [
+    "fogo"
+   ],
+   "efeitos": [
+    "brasas"
+   ]
+  },
+  {
+   "img": "10.png",
+   "mov": "sobe",
+   "fala": "Naquela noite, a forja acendeu. A fogueira cresceu. E ninguém congelou.",
+   "sons": [
+    {
+     "som": "fogo_pega",
+     "em": "acendeu"
+    },
+    {
+     "som": "fogo_pega",
+     "em": "cresceu"
+    }
+   ],
+   "ambientes": [
+    "fogo"
+   ],
+   "efeitos": [
+    "neve"
+   ]
+  },
+  {
+   "img": "11.png",
+   "mov": "aproxima",
+   "foco": [
+    0.5,
+    0.45
+   ],
+   "fala": "Só Bento não dormiu. Todo muro tem marca de martelo, de ferro, de mão. Aquele não tinha nenhuma.",
+   "sons": [
+    {
+     "som": "suspiro",
+     "em": "nenhuma"
+    }
+   ],
+   "ambientes": [
+    "vento"
+   ],
+   "volume": 0.6,
+   "depois": 0.9
+  },
+  {
+   "img": "12.png",
+   "mov": "aproxima",
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "fala": "Aldrava jurava que foi Norvão. Norvão jurava que foi Aldrava. Mas ninguém construiu aquele muro.",
+   "sons": [
+    {
+     "som": "racha",
+     "em": "ninguém"
+    }
+   ],
+   "ambientes": [
+    "vento"
+   ],
+   "golpes": [
+    {
+     "tipo": "tremor",
+     "em": "ninguém"
+    }
+   ]
+  },
+  {
+   "img": "13.png",
+   "mov": "sobe",
+   "fala": "Então, de onde ele veio? Comenta a sua ideia. As melhores entram na história.",
+   "sons": [
+    {
+     "som": "boom",
+     "em": "veio"
+    }
+   ],
+   "ambientes": [
+    "vento"
+   ],
+   "efeitos": [
+    "neve"
+   ],
+   "depois": 0.9,
+   "saida": "preto"
+  }
+ ],
+ "montagem": "animacao do Claude"
+}
