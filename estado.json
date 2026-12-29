@@ -18,10 +18,11 @@
  },
  "ep03": {
   "titulo": "A fresta",
-  "status": "pronto",
+  "status": "agendado",
   "video_vidiq": "da620a86-c078-4bf4-80a4-6c7f68e029de",
   "planejado": "2026-12-29 21:10",
-  "rascunho_vidiq": "489d4d6b-15e9-4f67-bf91-9e4be5487ffb"
+  "rascunho_vidiq": "489d4d6b-15e9-4f67-bf91-9e4be5487ffb",
+  "youtube": "tsN-kPUkQdE"
  },
  "ep04": {
   "titulo": "O pão",
