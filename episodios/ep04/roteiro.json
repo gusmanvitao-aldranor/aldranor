@@ -1,0 +1,326 @@
+{
+ "musica": "sombria",
+ "minimo": 65,
+ "destaques": [
+  "prato",
+  "pão",
+  "vivo"
+ ],
+ "cenas": [
+  {
+   "img": "01.png",
+   "mov": "aproxima",
+   "foco": [
+    0.5,
+    0.6
+   ],
+   "fala": "Ninguém pisava no salão do trono desde a guerra. Então, de quem era aquele prato?",
+   "sons": [
+    {
+     "som": "batida",
+     "em": 0.1
+    },
+    {
+     "som": "boom",
+     "em": "prato"
+    }
+   ],
+   "ambientes": [
+    "masmorra"
+   ],
+   "efeitos": [
+    "poeira"
+   ]
+  },
+  {
+   "img": "02.png",
+   "mov": "aproxima",
+   "foco": [
+    0.5,
+    0.65
+   ],
+   "fala": "Fazia dias que as batidas tinham voltado. Três, toda noite, sempre na mesma hora.",
+   "sons": [
+    {
+     "som": "batida",
+     "em": "Três"
+    }
+   ],
+   "golpes": [
+    {
+     "tipo": "tremor",
+     "em": "Três"
+    }
+   ],
+   "ambientes": [
+    "masmorra"
+   ],
+   "efeitos": [
+    "poeira"
+   ],
+   "titulo": {
+    "linhas": [
+     [
+      "EPISÓDIO",
+      30
+     ],
+     [
+      "4",
+      56
+     ]
+    ]
+   }
+  },
+  {
+   "img": "03.png",
+   "mov": "afasta",
+   "fala": "Íria jurava que era Noro cavando um túnel. Noro jurava que era Íria. E ninguém tinha coragem de entrar.",
+   "sons": [
+    {
+     "som": "tambor",
+     "em": "Íria"
+    },
+    {
+     "som": "tambor",
+     "em": "Noro"
+    },
+    {
+     "som": "timbal",
+     "em": "coragem"
+    }
+   ],
+   "ambientes": [
+    "vento"
+   ],
+   "efeitos": [
+    "neve"
+   ]
+  },
+  {
+   "img": "04.png",
+   "mov": "sobe",
+   "fala": "Só que Tito era caçador. E caçador não foge de barulho. Vai atrás.",
+   "sons": [
+    {
+     "som": "espada",
+     "em": "atrás"
+    }
+   ],
+   "ambientes": [
+    "vento",
+    "passos"
+   ],
+   "efeitos": [
+    "neve"
+   ]
+  },
+  {
+   "img": "05.png",
+   "mov": "esquerda",
+   "fala": "Ele entrou sozinho, com o arco na mão, procurando o túnel. Não tinha túnel nenhum.",
+   "sons": [
+    {
+     "som": "rangido",
+     "em": "entrou"
+    },
+    {
+     "som": "boom",
+     "em": "nenhum"
+    }
+   ],
+   "ambientes": [
+    "masmorra",
+    "passos"
+   ],
+   "efeitos": [
+    "poeira"
+   ]
+  },
+  {
+   "img": "06.png",
+   "mov": "sobe",
+   "fala": "Tinha pegadas. Um caminho gasto na poeira, de alguém que ia até o trono e voltava. Muitas vezes.",
+   "sons": [
+    {
+     "som": "sussurro",
+     "em": "alguém"
+    },
+    {
+     "som": "timbal",
+     "em": "Muitas"
+    }
+   ],
+   "ambientes": [
+    "masmorra"
+   ],
+   "efeitos": [
+    "poeira"
+   ]
+  },
+  {
+   "img": "07.png",
+   "mov": "aproxima",
+   "foco": [
+    0.5,
+    0.55
+   ],
+   "fala": "No fim do caminho, um prato vazio. Do lado dele, farelo de pão. Ainda macio.",
+   "sons": [
+    {
+     "som": "pedra",
+     "em": "prato"
+    },
+    {
+     "som": "coracao",
+     "em": "macio"
+    }
+   ],
+   "ambientes": [
+    "masmorra"
+   ],
+   "volume": 0.7
+  },
+  {
+   "img": "08.png",
+   "mov": "aproxima",
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "fala": "Tito olhou para o prato. Depois, para a rachadura no chão. E entendeu.",
+   "sons": [
+    {
+     "som": "sussurro",
+     "em": "rachadura"
+    },
+    {
+     "som": "suspiro",
+     "em": "entendeu"
+    }
+   ],
+   "ambientes": [
+    "masmorra"
+   ],
+   "volume": 0.5,
+   "depois": 0.9
+  },
+  {
+   "img": "09.png",
+   "mov": "aproxima",
+   "foco": [
+    0.5,
+    0.6
+   ],
+   "fala": "O que batia lá embaixo estava vivo. E alguém levava comida para ele.",
+   "sons": [
+    {
+     "som": "batida",
+     "em": "vivo"
+    },
+    {
+     "som": "boom",
+     "em": "alguém"
+    }
+   ],
+   "golpes": [
+    {
+     "tipo": "tremor",
+     "em": "vivo"
+    }
+   ],
+   "ambientes": [
+    "masmorra"
+   ],
+   "efeitos": [
+    "poeira"
+   ]
+  },
+  {
+   "img": "10.png",
+   "mov": "direita",
+   "fala": "Nessa hora, ele ouviu passos. Uma sombra correu atrás da coluna e sumiu.",
+   "sons": [
+    {
+     "som": "coracao",
+     "em": "passos"
+    },
+    {
+     "som": "subida",
+     "em": "sombra"
+    },
+    {
+     "som": "porta",
+     "em": "sumiu"
+    }
+   ],
+   "ambientes": [
+    "masmorra",
+    "passos"
+   ]
+  },
+  {
+   "img": "11.png",
+   "mov": "aproxima",
+   "foco": [
+    0.5,
+    0.6
+   ],
+   "fala": "Tito correu até a porta. Só achou um pão caído na neve. Ainda quente.",
+   "sons": [
+    {
+     "som": "impacto",
+     "em": "porta"
+    },
+    {
+     "som": "coracao",
+     "em": "quente"
+    }
+   ],
+   "ambientes": [
+    "vento"
+   ],
+   "efeitos": [
+    "neve"
+   ],
+   "volume": 0.6
+  },
+  {
+   "img": "12.png",
+   "mov": "afasta",
+   "fala": "Aquele caminho era antigo, de antes dos moradores novos. E só seis pessoas sobraram da guerra. Tito é uma delas. Faltam cinco.",
+   "sons": [
+    {
+     "som": "sino",
+     "em": "seis"
+    },
+    {
+     "som": "boom",
+     "em": "cinco"
+    }
+   ],
+   "ambientes": [
+    "fogo"
+   ]
+  },
+  {
+   "img": "13.png",
+   "mov": "afasta",
+   "fala": "Quem está levando o pão? Comenta o seu palpite. As melhores ideias entram na história.",
+   "sons": [
+    {
+     "som": "boom",
+     "em": "pão"
+    }
+   ],
+   "ambientes": [
+    "vento"
+   ],
+   "efeitos": [
+    "neve"
+   ],
+   "depois": 0.9,
+   "saida": "preto"
+  }
+ ],
+ "montagem": "animacao do Claude"
+}
