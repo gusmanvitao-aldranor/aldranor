@@ -8,20 +8,25 @@
  },
  "ep02": {
   "titulo": "Qual é o seu nome?",
-  "status": "agendado",
+  "status": "postado",
   "rascunho_vidiq": "12b2f583-e02d-46df-b1b9-97c76de2a23a",
   "planejado": "2026-12-28 21:10",
   "video_vidiq": "0ed6e24e-2628-43d5-a5a4-fa41f4363591",
-  "youtube": "wGzf08mh9mM"
+  "youtube": "wGzf08mh9mM",
+  "instagram": "https://www.instagram.com/reel/DhgwfbaKsOI/",
+  "tiktok": "https://www.tiktok.com/@aldranor6/video/7724511542544223496"
  },
  "ep03": {
   "titulo": "A fresta",
   "status": "pronto",
   "video_vidiq": "da620a86-c078-4bf4-80a4-6c7f68e029de",
-  "planejado": "2026-12-29 21:10"
+  "planejado": "2026-12-29 21:10",
+  "rascunho_vidiq": "489d4d6b-15e9-4f67-bf91-9e4be5487ffb"
  },
  "ep04": {
   "titulo": "O pão",
-  "status": "pedido"
+  "status": "pronto",
+  "video_vidiq": "226cb573-1d91-4255-a3ec-34a7a1b1d2ff",
+  "planejado": "2026-12-30 21:10"
  }
 }
