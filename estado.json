@@ -18,16 +18,22 @@
  },
  "ep03": {
   "titulo": "A fresta",
-  "status": "agendado",
+  "status": "postado",
   "video_vidiq": "da620a86-c078-4bf4-80a4-6c7f68e029de",
   "planejado": "2026-12-29 21:10",
   "rascunho_vidiq": "489d4d6b-15e9-4f67-bf91-9e4be5487ffb",
-  "youtube": "tsN-kPUkQdE"
+  "youtube": "tsN-kPUkQdE",
+  "instagram": "https://www.instagram.com/reel/DhjVR-2tZc2/",
+  "tiktok": "https://www.tiktok.com/@aldranor6/video/7724882666952297736"
  },
  "ep04": {
   "titulo": "O pão",
   "status": "pronto",
   "video_vidiq": "226cb573-1d91-4255-a3ec-34a7a1b1d2ff",
   "planejado": "2026-12-30 21:10"
+ },
+ "ep05": {
+  "titulo": "O muro ouviu",
+  "status": "pedido"
  }
 }

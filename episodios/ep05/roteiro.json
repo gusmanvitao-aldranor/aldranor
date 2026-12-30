@@ -1,0 +1,340 @@
+{
+ "musica": "cordas",
+ "minimo": 65,
+ "destaques": [
+  "muro",
+  "palmo",
+  "ouviu"
+ ],
+ "cenas": [
+  {
+   "img": "01.png",
+   "mov": "sobe",
+   "fala": "Naquela noite, o muro de Aldranor cresceu. E ninguém colocou uma pedra.",
+   "sons": [
+    {
+     "som": "pedra",
+     "em": "cresceu"
+    },
+    {
+     "som": "boom",
+     "em": "ninguém"
+    }
+   ],
+   "ambientes": [
+    "vento"
+   ],
+   "efeitos": [
+    "neve"
+   ],
+   "golpes": [
+    {
+     "tipo": "tremor",
+     "em": "cresceu"
+    }
+   ]
+  },
+  {
+   "img": "02.png",
+   "mov": "sobe",
+   "fala": "Tudo começou com Jonas. Ele jogou um gancho no alto e subiu a noite inteira.",
+   "sons": [
+    {
+     "som": "corrente",
+     "em": "gancho"
+    }
+   ],
+   "ambientes": [
+    "vento"
+   ],
+   "efeitos": [
+    "neve"
+   ],
+   "titulo": {
+    "linhas": [
+     [
+      "EPISÓDIO",
+      30
+     ],
+     [
+      "5",
+      56
+     ]
+    ]
+   }
+  },
+  {
+   "img": "03.png",
+   "mov": "esquerda",
+   "fala": "Quando chegou no topo, viu uma janela acesa. E gritou o nome da Ana.",
+   "sons": [
+    {
+     "som": "coracao",
+     "em": "janela"
+    },
+    {
+     "som": "timbal",
+     "em": "gritou"
+    }
+   ],
+   "ambientes": [
+    "vento"
+   ],
+   "efeitos": [
+    "neve"
+   ]
+  },
+  {
+   "img": "04.png",
+   "mov": "aproxima",
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "fala": "Ana apareceu. Não gritou nada. Só abriu o casaco e mostrou a barriga.",
+   "sons": [
+    {
+     "som": "suspiro",
+     "em": "apareceu"
+    },
+    {
+     "som": "coracao",
+     "em": "barriga"
+    }
+   ],
+   "ambientes": [
+    "vento"
+   ],
+   "volume": 0.6,
+   "depois": 0.8
+  },
+  {
+   "img": "05.png",
+   "mov": "aproxima",
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "fala": "Jonas ficou sem voz. Ele ia ser pai. E tinha um muro no meio.",
+   "sons": [
+    {
+     "som": "coracao",
+     "em": "pai"
+    },
+    {
+     "som": "boom",
+     "em": "muro"
+    }
+   ],
+   "ambientes": [
+    "vento"
+   ],
+   "efeitos": [
+    "neve"
+   ],
+   "volume": 0.6,
+   "depois": 0.8
+  },
+  {
+   "img": "06.png",
+   "mov": "afasta",
+   "fala": "Só que o grito acordou o reino. Jonas teve que descer. Íria e Noro subiram, um de cada lado.",
+   "sons": [
+    {
+     "som": "sino",
+     "em": "acordou"
+    },
+    {
+     "som": "tambor",
+     "em": "Íria"
+    },
+    {
+     "som": "tambor",
+     "em": "Noro"
+    }
+   ],
+   "ambientes": [
+    "vento",
+    "passos"
+   ],
+   "efeitos": [
+    "neve"
+   ]
+  },
+  {
+   "img": "07.png",
+   "mov": "aproxima",
+   "foco": [
+    0.5,
+    0.45
+   ],
+   "fala": "Íria disse que Jonas era espião. Noro disse que Ana era isca.",
+   "sons": [
+    {
+     "som": "timbal",
+     "em": "espião"
+    },
+    {
+     "som": "timbal",
+     "em": "isca"
+    }
+   ],
+   "ambientes": [
+    "vento"
+   ],
+   "efeitos": [
+    "neve"
+   ]
+  },
+  {
+   "img": "08.png",
+   "mov": "aproxima",
+   "foco": [
+    0.5,
+    0.42
+   ],
+   "fala": "Aí eles gritaram tudo o que estava guardado. A coroa. O pai. A guerra.",
+   "sons": [
+    {
+     "som": "impacto",
+     "em": "coroa"
+    },
+    {
+     "som": "impacto",
+     "em": "pai"
+    },
+    {
+     "som": "trovao",
+     "em": "guerra"
+    }
+   ],
+   "ambientes": [
+    "vento"
+   ],
+   "golpes": [
+    {
+     "tipo": "tremor",
+     "em": "guerra"
+    }
+   ]
+  },
+  {
+   "img": "09.png",
+   "mov": "aproxima",
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "fala": "E, a cada grito, as velas tremiam. Em Aldrava e em Norvão. Ao mesmo tempo.",
+   "sons": [
+    {
+     "som": "sussurro",
+     "em": "tremiam"
+    },
+    {
+     "som": "boom",
+     "em": "mesmo"
+    }
+   ],
+   "ambientes": [
+    "fogo"
+   ],
+   "volume": 0.7
+  },
+  {
+   "img": "10.png",
+   "mov": "desce",
+   "fala": "De manhã, Bento foi medir o muro. A corda dele descia do topo e sempre encostava no chão.",
+   "sons": [
+    {
+     "som": "rangido",
+     "em": "corda"
+    }
+   ],
+   "ambientes": [
+    "vento"
+   ]
+  },
+  {
+   "img": "11.png",
+   "mov": "aproxima",
+   "foco": [
+    0.5,
+    0.62
+   ],
+   "fala": "Naquele dia, não. Faltava um palmo. O muro tinha crescido em uma noite só.",
+   "sons": [
+    {
+     "som": "suspiro",
+     "em": "não"
+    },
+    {
+     "som": "pedra",
+     "em": "palmo"
+    },
+    {
+     "som": "boom",
+     "em": "crescido"
+    }
+   ],
+   "ambientes": [
+    "vento"
+   ],
+   "volume": 0.6,
+   "golpes": [
+    {
+     "tipo": "tremor",
+     "em": "crescido"
+    }
+   ]
+  },
+  {
+   "img": "12.png",
+   "mov": "aproxima",
+   "foco": [
+    0.5,
+    0.45
+   ],
+   "fala": "Bento correu até a fresta. Ela estava mais estreita. E falou baixinho para Runa: acho que o muro ouviu.",
+   "sons": [
+    {
+     "som": "pedra",
+     "em": "estreita"
+    },
+    {
+     "som": "sussurro",
+     "em": "baixinho"
+    },
+    {
+     "som": "racha",
+     "em": "ouviu"
+    }
+   ],
+   "ambientes": [
+    "vento"
+   ],
+   "volume": 0.5,
+   "depois": 0.9
+  },
+  {
+   "img": "13.png",
+   "mov": "afasta",
+   "fala": "Se briga faz o muro crescer, o que faz ele descer? Comenta a sua ideia. As melhores entram na história.",
+   "sons": [
+    {
+     "som": "boom",
+     "em": "descer"
+    }
+   ],
+   "ambientes": [
+    "vento"
+   ],
+   "efeitos": [
+    "neve"
+   ],
+   "depois": 0.9,
+   "saida": "preto"
+  }
+ ],
+ "montagem": "animacao do Claude"
+}

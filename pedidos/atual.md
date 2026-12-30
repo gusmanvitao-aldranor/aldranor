@@ -1,6 +1,6 @@
-# Pedido de imagens: episódio 4
+# Pedido de imagens: episódio 5
 
-Gere as **13 imagens** abaixo, uma de cada vez, e salve cada uma no repositório `gusmanvitao-aldranor/aldranor`, branch `main`, no caminho `entrada/ep04/`, com o nome indicado.
+Gere as **13 imagens** abaixo, uma de cada vez, e salve cada uma no repositório `gusmanvitao-aldranor/aldranor`, branch `main`, no caminho `entrada/ep05/`, com o nome indicado.
 
 ## Como trabalhar
 - Antes de tudo, veja o que já existe na pasta de destino. Se todas as imagens da lista já estiverem lá, não gere nada e termine.
@@ -16,28 +16,28 @@ Gere as **13 imagens** abaixo, uma de cada vez, e salve cada uma no repositório
 - Nenhum texto, letra, número, logotipo ou moldura.
 
 ## Personagens, iguais em todas as imagens
-- Em `referencias/elenco.png`: **Tito** (em cima, à direita: cabelo escuro arroxeado e bagunçado, barba cheia, capa azul, colete azul, mangas creme, calça e botas marrons). Neste episódio ele leva um arco de madeira e uma aljava de flechas nas costas.
-- **Tito não é o Noro.** Tito não tem corte no olho, nem gola de pele, nem armadura.
-- Em `referencias/personagens.png`: **Íria** (a primeira: cabelo ruivo com trança, tiara dourada, vestido laranja, capa vinho) e **Noro** (o segundo: cabelo preto, corte no olho, gola de pele cinza, roupa azul). Os dois só aparecem nas imagens 03 e 12. O rei, terceiro da imagem, morreu e **não aparece**.
-- Em `referencias/elenco.png`: **Bento** (em cima, à esquerda: cabelo e barba castanhos, capa laranja), **Dália** (no meio, à esquerda: coque castanho, capa laranja, avental creme) e **Runa** (no meio, à direita: trança loira, capa azul, avental creme). Os três só aparecem na imagem 12.
-- **Ana e Jonas não aparecem** neste episódio.
-- **A sombra** (imagens 10 e 13): uma pessoa toda coberta por um manto comprido com capuz, cinza-escuro, quase preto. Não dá para saber quem é, nem se é homem ou mulher: sem rosto, sem cabelo, sem mãos à mostra e sem nenhum detalhe laranja ou azul.
-- O **salão do trono** é o de `entrada/ep02/12.png`, igual em todas: trono dourado com encosto vinho, três degraus de pedra, colunas roxas, janela alta atrás. Do pé do trono desce uma rachadura no chão, com luz roxa saindo dela. Agora é inverno: pela janela se vê neve e lua, não chuva. O chão tem uma camada de poeira.
-- O **prato** é igual em todas: de barro marrom, simples, redondo, com uma lasca na borda.
+- Em `referencias/personagens.png`: **Íria** (a primeira: cabelo ruivo com trança, tiara dourada, vestido laranja, capa vinho) e **Noro** (o segundo: cabelo preto, corte no olho, gola de pele cinza, ombreira de metal, roupa azul). O rei, terceiro da imagem, morreu e **não aparece**.
+- Em `referencias/elenco.png`: **Bento** (em cima, à esquerda: cabelo e barba castanhos, capa laranja), **Runa** (no meio, à direita: trança loira, capa azul, avental creme), **Ana** (embaixo, à esquerda: cabelo castanho curto, na altura do queixo, casaco marrom, vestido laranja, avental creme) e **Jonas** (embaixo, à direita: cabelo preto curto, barba rala, colete azul, mangas creme dobradas, mochila marrom).
+- **Ana está grávida**, com a barriga redonda e já visível por baixo do vestido e do avental. Ela está sempre toda vestida.
+- **Jonas não é o Noro.** Jonas não tem corte no olho, nem gola de pele, nem armadura, nem capa.
+- **Tito e Dália não aparecem** neste episódio. Não há figurantes em nenhuma imagem.
+- O **muro** é o mesmo de `entrada/ep03/01.png` e `entrada/ep03/13.png`: muito alto, de pedra cinza-arroxeada, blocos grandes e lisos, com neve em cima, sem marca de ferramenta, sem porta e sem escada. Dá para ficar de pé no topo.
+- A **corda do Jonas** é grossa, bege, com um gancho de ferro na ponta. A **corda de medir do Bento** é fina, marrom, com nós a espaços iguais e uma pedrinha amarrada na ponta de baixo. São duas cordas diferentes.
+- As imagens 01 a 09 e a 13 são à noite. As imagens 10, 11 e 12 são de manhã bem cedo, com céu lilás e luz fria.
 
 ## Imagens
-1. `01.png`: o salão do trono vazio, visto de perto do chão: em primeiro plano, o prato vazio ao lado da rachadura com luz roxa; ao fundo, o trono. Sem pessoas.
-2. `02.png`: a rachadura no chão do salão, vista de cima, em diagonal, com luz roxa forte saindo dela e pedrinhas e poeira pulando em volta. O pé do trono aparece no alto da imagem. Sem prato e sem pessoas.
-3. `03.png`: a porta dupla do castelo no meio, alta, de madeira, fechada, à noite, na neve. À esquerda, longe da porta, Íria com luz laranja; à direita, longe da porta, Noro com luz azul. Os dois olham um para o outro, desconfiados. Só os dois.
-4. `04.png`: Tito de corpo inteiro, de noite, na neve, com o arco na mão, andando em direção ao castelo escuro ao fundo. Uma rua de casas com luz azul fraca atrás dele. Só Tito.
-5. `05.png`: Tito dentro do salão do trono, de lado, com o arco pronto apontado para baixo, pisando devagar. Luz da lua entrando pela janela. O salão é enorme e ele é pequeno na cena. Só Tito.
-6. `06.png`: Tito agachado, de costas ou de lado, olhando o chão empoeirado: um caminho estreito de pegadas, gasto de tanto uso, vai da porta até o trono. As pegadas são comuns, de bota. Só Tito.
-7. `07.png`: close do prato de barro vazio no chão de pedra, com farelos de pão claros ao lado, iluminado pela luz roxa da rachadura. A mão de Tito (manga creme) pega um farelo entre dois dedos. Sem rosto.
-8. `08.png`: close do rosto de Tito, assustado, olhos bem abertos, olhando para baixo, iluminado de baixo para cima pela luz roxa. Só Tito.
-9. `09.png`: o trono visto de frente, com a rachadura aberta no pé dele e uma luz roxa muito forte subindo do chão, iluminando as colunas. Tito pequeno, de costas, dando um passo para trás. O prato no chão, ao lado da rachadura. Não mostre nada nem ninguém dentro da rachadura.
-10. `10.png`: o salão escuro, com fileira de colunas: a sombra, de capuz e manto, correndo atrás de uma coluna à direita, carregando um cesto coberto com pano. Em primeiro plano, à esquerda, Tito se virando assustado na direção dela.
-11. `11.png`: a porta do castelo aberta, à noite, vista de fora: Tito ajoelhado na neve, segurando com as duas mãos um pão redondo que solta vapor. Pegadas na neve somem no escuro. Só Tito.
-12. `12.png`: seis retratos do peito para cima, em duas colunas e três linhas, separados só pela luz, sem moldura. À esquerda, com luz laranja, de cima para baixo: Íria, Bento e Dália. À direita, com luz azul, de cima para baixo: Noro, Tito e Runa. Todos sérios, olhando para a frente, com a mesma expressão, para ninguém parecer mais culpado que os outros.
-13. `13.png`: a sombra vista de costas, pequena e longe, sozinha na neve à noite, com o cesto coberto no braço, entre as casas de luz laranja à esquerda e as casas de luz azul à direita, bem no meio da imagem. O castelo escuro ao fundo, com uma luz roxa fraca na janela.
+1. `01.png`: o muro visto de baixo, enorme, subindo até tapar metade da lua, com neve e poeira de pedra caindo do topo. Casas pequenas com luz laranja à esquerda e luz azul à direita. Sem pessoas.
+2. `02.png`: Jonas de corpo inteiro, de lado, do lado azul, escalando o muro pela corda grossa, com os pés apoiados na pedra, no meio da subida. Neve e vento. O chão fica longe, lá embaixo, com casinhas de luz azul. O gancho não precisa aparecer. Só Jonas.
+3. `03.png`: Jonas em cima do muro, à direita, de joelhos na neve, visto de lado, olhando para a esquerda, com a mão ao lado da boca, gritando. À esquerda, longe e mais embaixo, uma única casa com uma janela de luz laranja forte. As outras casas estão apagadas. Ninguém na janela ainda. Só Jonas.
+4. `04.png`: Ana na janela aberta, de frente, da cintura para cima, com luz laranja de vela atrás dela. Ela abre o casaco marrom com uma mão e põe a outra na barriga redonda, por cima do avental. Olhos cheios de lágrimas e um sorriso pequeno. Só Ana.
+5. `05.png`: close do rosto de Jonas, no alto do muro, com neve no cabelo, olhos arregalados e molhados, boca meio aberta, sem conseguir falar. Luz laranja distante batendo no rosto dele pela esquerda, luz azul por trás. Só Jonas.
+6. `06.png`: o topo do muro visto de longe, como uma passarela de pedra com neve. Íria chega pela esquerda, com uma tocha de luz laranja; Noro chega pela direita, com uma lanterna de luz azul. Os dois andam com raiva um na direção do outro, ainda separados, com o meio vazio. A corda grossa do Jonas aparece solta, pendurada do lado direito. Só os dois.
+7. `07.png`: Íria à esquerda e Noro à direita, da cintura para cima, frente a frente no alto do muro. Íria aponta para baixo, para o lado azul; Noro aponta para baixo, para o lado laranja. Os dois acusam com raiva, de boca aberta. Nenhuma arma. Só os dois.
+8. `08.png`: close dos dois rostos de perfil, muito perto um do outro, gritando: Íria à esquerda, com luz laranja, e Noro à direita, com luz azul. Vapor saindo das bocas. Olhos com raiva e também com lágrimas. Eles não se tocam. Só os dois.
+9. `09.png`: duas janelas lado a lado, separadas pelo muro escuro no meio: a da esquerda com moldura de luz laranja, a da direita com moldura de luz azul. Em cada uma, três velas acesas no parapeito, com as chamas amarelas tortas, todas inclinadas para o meio da imagem. Janelas fechadas. Sem pessoas.
+10. `10.png`: Bento de corpo inteiro, de manhã, do lado de Aldrava, ao pé do muro, na neve, olhando para cima. A corda fina de medir desce reta do topo do muro, ao lado dele, e Bento a segura com uma mão. O pé da corda não aparece: fica atrás da perna dele. Só Bento.
+11. `11.png`: close no pé do muro, na neve pisada: a ponta da corda fina, com a pedrinha amarrada, parada no ar, sem encostar no chão. Entre a pedrinha e a neve, a mão aberta de Bento (manga marrom, ponta da capa laranja) mede o espaço vazio, que é exatamente do tamanho de um palmo. Sem rosto.
+12. `12.png`: o muro visto em corte, no meio da imagem, com uma fresta vertical muito fina, bem mais fina do que em `entrada/ep03/08.png`. Bento à esquerda, com luz laranja, encosta a mão e o rosto na pedra, assustado, cochichando. Runa à direita, com luz azul, encosta o ouvido na pedra, de olhos arregalados. Só os dois.
+13. `13.png`: o muro bem no meio, de frente, altíssimo, tapando a lua quase toda, só com um fio de luz da lua por cima dele. Lá embaixo, bem pequenos, Ana à esquerda, com luz laranja, e Jonas à direita, com luz azul, cada um com a mão encostada no muro, no mesmo ponto. Só os dois.
 
 No fim, diga quantas imagens foram salvas no GitHub.
