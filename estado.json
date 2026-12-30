@@ -30,10 +30,13 @@
   "titulo": "O pão",
   "status": "pronto",
   "video_vidiq": "226cb573-1d91-4255-a3ec-34a7a1b1d2ff",
-  "planejado": "2026-12-30 21:10"
+  "planejado": "2026-12-30 21:10",
+  "rascunho_vidiq": "c61afdb1-7abf-4772-98d8-de36051ab3ae"
  },
  "ep05": {
   "titulo": "O muro ouviu",
-  "status": "pedido"
+  "status": "pronto",
+  "video_vidiq": "5291f9cf-7223-444f-af48-f1c58671df25",
+  "planejado": "2026-12-31 21:10"
  }
 }
