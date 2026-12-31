@@ -1,6 +1,6 @@
-# Pedido de imagens: episódio 5
+# Pedido de imagens: episódio 6
 
-Gere as **13 imagens** abaixo, uma de cada vez, e salve cada uma no repositório `gusmanvitao-aldranor/aldranor`, branch `main`, no caminho `entrada/ep05/`, com o nome indicado.
+Gere as **13 imagens** abaixo, uma de cada vez, e salve cada uma no repositório `gusmanvitao-aldranor/aldranor`, branch `main`, no caminho `entrada/ep06/`, com o nome indicado.
 
 ## Como trabalhar
 - Antes de tudo, veja o que já existe na pasta de destino. Se todas as imagens da lista já estiverem lá, não gere nada e termine.
@@ -16,28 +16,31 @@ Gere as **13 imagens** abaixo, uma de cada vez, e salve cada uma no repositório
 - Nenhum texto, letra, número, logotipo ou moldura.
 
 ## Personagens, iguais em todas as imagens
-- Em `referencias/personagens.png`: **Íria** (a primeira: cabelo ruivo com trança, tiara dourada, vestido laranja, capa vinho) e **Noro** (o segundo: cabelo preto, corte no olho, gola de pele cinza, ombreira de metal, roupa azul). O rei, terceiro da imagem, morreu e **não aparece**.
-- Em `referencias/elenco.png`: **Bento** (em cima, à esquerda: cabelo e barba castanhos, capa laranja), **Runa** (no meio, à direita: trança loira, capa azul, avental creme), **Ana** (embaixo, à esquerda: cabelo castanho curto, na altura do queixo, casaco marrom, vestido laranja, avental creme) e **Jonas** (embaixo, à direita: cabelo preto curto, barba rala, colete azul, mangas creme dobradas, mochila marrom).
-- **Ana está grávida**, com a barriga redonda e já visível por baixo do vestido e do avental. Ela está sempre toda vestida.
-- **Jonas não é o Noro.** Jonas não tem corte no olho, nem gola de pele, nem armadura, nem capa.
-- **Tito e Dália não aparecem** neste episódio. Não há figurantes em nenhuma imagem.
-- O **muro** é o mesmo de `entrada/ep03/01.png` e `entrada/ep03/13.png`: muito alto, de pedra cinza-arroxeada, blocos grandes e lisos, com neve em cima, sem marca de ferramenta, sem porta e sem escada. Dá para ficar de pé no topo.
-- A **corda do Jonas** é grossa, bege, com um gancho de ferro na ponta. A **corda de medir do Bento** é fina, marrom, com nós a espaços iguais e uma pedrinha amarrada na ponta de baixo. São duas cordas diferentes.
-- As imagens 01 a 09 e a 13 são à noite. As imagens 10, 11 e 12 são de manhã bem cedo, com céu lilás e luz fria.
+- Em `referencias/elenco.png`: **Tito** (em cima, à direita: cabelo escuro arroxeado e bagunçado, barba cheia, capa azul, colete azul, mangas creme, calça e botas marrons). Use também `entrada/ep04/08.png` e `entrada/ep04/11.png` para o rosto e a roupa dele.
+- Neste episódio Tito está **sem arco, sem flechas e sem aljava** em todas as imagens, menos na 02, em que o arco e a aljava aparecem pendurados na parede.
+- Em `referencias/personagens.png`: **Noro** (o segundo: cabelo preto, corte no olho, gola de pele cinza, ombreira de metal, roupa azul). Ele **só aparece na imagem 02**. O rei, terceiro da imagem, morreu e **não aparece**.
+- **Tito não é o Noro.** Tito não tem corte no olho, nem gola de pele, nem armadura.
+- **Íria, Bento, Dália, Runa, Ana e Jonas não aparecem** neste episódio. Não há figurantes em nenhuma imagem.
+- **Nunca mostre quem está debaixo do trono**: nem corpo, nem rosto, nem olhos, nem mão, nem sombra ou silhueta. Dentro da rachadura só existe luz roxa ou escuridão.
+- O **salão do trono** é o de `entrada/ep04/01.png` e `entrada/ep04/09.png`, igual em todas: trono dourado com encosto vinho, três degraus de pedra, colunas roxas, janela alta atrás com neve e lua. Do pé do trono desce uma rachadura no chão, com luz roxa. O chão é de pedra, com poeira.
+- A rachadura é **estreita**: cabe um dedo, não cabe uma mão. É a mesma em todas as imagens.
+- A **vela** do Tito é igual em todas: curta, creme, num castiçal simples de ferro com argola, com chama amarela.
+- O **prato** é o de `entrada/ep04/07.png`: de barro marrom, redondo, com uma lasca na borda. Só aparece onde a lista pede.
+- Todas as imagens são à noite.
 
 ## Imagens
-1. `01.png`: o muro visto de baixo, enorme, subindo até tapar metade da lua, com neve e poeira de pedra caindo do topo. Casas pequenas com luz laranja à esquerda e luz azul à direita. Sem pessoas.
-2. `02.png`: Jonas de corpo inteiro, de lado, do lado azul, escalando o muro pela corda grossa, com os pés apoiados na pedra, no meio da subida. Neve e vento. O chão fica longe, lá embaixo, com casinhas de luz azul. O gancho não precisa aparecer. Só Jonas.
-3. `03.png`: Jonas em cima do muro, à direita, de joelhos na neve, visto de lado, olhando para a esquerda, com a mão ao lado da boca, gritando. À esquerda, longe e mais embaixo, uma única casa com uma janela de luz laranja forte. As outras casas estão apagadas. Ninguém na janela ainda. Só Jonas.
-4. `04.png`: Ana na janela aberta, de frente, da cintura para cima, com luz laranja de vela atrás dela. Ela abre o casaco marrom com uma mão e põe a outra na barriga redonda, por cima do avental. Olhos cheios de lágrimas e um sorriso pequeno. Só Ana.
-5. `05.png`: close do rosto de Jonas, no alto do muro, com neve no cabelo, olhos arregalados e molhados, boca meio aberta, sem conseguir falar. Luz laranja distante batendo no rosto dele pela esquerda, luz azul por trás. Só Jonas.
-6. `06.png`: o topo do muro visto de longe, como uma passarela de pedra com neve. Íria chega pela esquerda, com uma tocha de luz laranja; Noro chega pela direita, com uma lanterna de luz azul. Os dois andam com raiva um na direção do outro, ainda separados, com o meio vazio. A corda grossa do Jonas aparece solta, pendurada do lado direito. Só os dois.
-7. `07.png`: Íria à esquerda e Noro à direita, da cintura para cima, frente a frente no alto do muro. Íria aponta para baixo, para o lado azul; Noro aponta para baixo, para o lado laranja. Os dois acusam com raiva, de boca aberta. Nenhuma arma. Só os dois.
-8. `08.png`: close dos dois rostos de perfil, muito perto um do outro, gritando: Íria à esquerda, com luz laranja, e Noro à direita, com luz azul. Vapor saindo das bocas. Olhos com raiva e também com lágrimas. Eles não se tocam. Só os dois.
-9. `09.png`: duas janelas lado a lado, separadas pelo muro escuro no meio: a da esquerda com moldura de luz laranja, a da direita com moldura de luz azul. Em cada uma, três velas acesas no parapeito, com as chamas amarelas tortas, todas inclinadas para o meio da imagem. Janelas fechadas. Sem pessoas.
-10. `10.png`: Bento de corpo inteiro, de manhã, do lado de Aldrava, ao pé do muro, na neve, olhando para cima. A corda fina de medir desce reta do topo do muro, ao lado dele, e Bento a segura com uma mão. O pé da corda não aparece: fica atrás da perna dele. Só Bento.
-11. `11.png`: close no pé do muro, na neve pisada: a ponta da corda fina, com a pedrinha amarrada, parada no ar, sem encostar no chão. Entre a pedrinha e a neve, a mão aberta de Bento (manga marrom, ponta da capa laranja) mede o espaço vazio, que é exatamente do tamanho de um palmo. Sem rosto.
-12. `12.png`: o muro visto em corte, no meio da imagem, com uma fresta vertical muito fina, bem mais fina do que em `entrada/ep03/08.png`. Bento à esquerda, com luz laranja, encosta a mão e o rosto na pedra, assustado, cochichando. Runa à direita, com luz azul, encosta o ouvido na pedra, de olhos arregalados. Só os dois.
-13. `13.png`: o muro bem no meio, de frente, altíssimo, tapando a lua quase toda, só com um fio de luz da lua por cima dele. Lá embaixo, bem pequenos, Ana à esquerda, com luz laranja, e Jonas à direita, com luz azul, cada um com a mão encostada no muro, no mesmo ponto. Só os dois.
+1. `01.png`: o pé do trono visto de perto do chão, com a rachadura em primeiro plano, bem no meio, e luz roxa forte saindo dela. Pedrinhas e poeira pulando em volta. O trono sobe ao fundo, enorme e escuro. Sem pessoas e sem prato.
+2. `02.png`: a ferraria de Norvão, com a forja acesa ao fundo. Tito à esquerda, sério, com um pão redondo na mão, explicando. Noro à direita, de braços cruzados, rindo com deboche. O arco e a aljava de Tito pendurados na parede, atrás dele. Luz azul da janela e luz da forja nos dois. Só os dois.
+3. `03.png`: o salão do trono vazio, visto de cima, em diagonal: a rachadura no chão com luz roxa, a poeira se levantando em três anéis em volta dela, e o prato de barro vazio ao lado. A lua aparece no reflexo de luz no chão. Sem pessoas e sem ratos.
+4. `04.png`: Tito de corpo inteiro, entrando no salão escuro pela porta entreaberta, com a vela na mão, protegendo a chama com a outra. Neve entrando pela porta atrás dele. Nenhuma arma. Só Tito.
+5. `05.png`: close do rosto de Tito de olhos fechados, de três quartos, com a cabeça inclinada, escutando com atenção. Luz amarela da vela de um lado do rosto e luz roxa de baixo. Só Tito.
+6. `06.png`: a rachadura vista bem de perto, na altura do chão, com a luz roxa pulsando e um pouco de poeira caindo para dentro dela. Ao lado, a vela no castiçal, apoiada na pedra, com a chama inclinada para o lado da rachadura. Sem pessoas.
+7. `07.png`: Tito ajoelhado no chão do salão, de lado, de corpo inteiro, com a palma da mão aberta encostada na pedra, ao lado da rachadura. A vela no chão, perto dele. Rosto com medo. O trono atrás, alto e escuro. Só Tito.
+8. `08.png`: close do punho fechado de Tito (manga creme) encostado na pedra, na hora da batida, com poeira saltando em volta. A rachadura com luz roxa passa ao lado. Sem rosto.
+9. `09.png`: o mesmo salão quase todo no escuro: a rachadura **apagada**, preta, sem nenhuma luz roxa. Só a vela, pequena, ilumina Tito ajoelhado no meio da imagem, imóvel, de olhos bem abertos. Só Tito.
+10. `10.png`: vista do chão, com a rachadura no meio acendendo de novo: luz roxa muito forte subindo dela, pedrinhas flutuando e poeira brilhando. Tito ajoelhado à direita, caindo para trás, apoiado nas mãos, assustado, com o rosto todo iluminado de roxo. Só Tito.
+11. `11.png`: Tito deitado de bruços no chão de pedra, visto de lado, com o ouvido encostado na rachadura e uma mão aberta na pedra. A luz roxa bate no rosto dele. A vela no chão, atrás. Só Tito.
+12. `12.png`: close muito perto do rosto de Tito, junto ao chão, de frente, com os olhos arregalados e molhados e a boca meio aberta, iluminado de baixo pela luz roxa. Expressão de espanto e pena, não de terror. Só Tito.
+13. `13.png`: o salão do trono visto de longe e do alto, imenso e escuro: Tito bem pequeno, ajoelhado diante do trono, com a vela ao lado, e a rachadura com luz roxa saindo do pé do trono e passando por ele. O prato vazio perto da rachadura. Só Tito.
 
 No fim, diga quantas imagens foram salvas no GitHub.

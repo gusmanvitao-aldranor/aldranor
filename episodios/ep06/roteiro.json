@@ -1,0 +1,350 @@
+{
+ "musica": "sombria",
+ "minimo": 65,
+ "destaques": [
+  "trono",
+  "batidas",
+  "pai"
+ ],
+ "cenas": [
+  {
+   "img": "01.png",
+   "mov": "aproxima",
+   "foco": [
+    0.5,
+    0.6
+   ],
+   "fala": "Toda noite, alguma coisa bate debaixo do trono. Hoje, alguém vai responder.",
+   "sons": [
+    {
+     "som": "batida",
+     "em": "bate"
+    },
+    {
+     "som": "boom",
+     "em": "responder"
+    }
+   ],
+   "ambientes": [
+    "masmorra"
+   ],
+   "efeitos": [
+    "poeira"
+   ],
+   "golpes": [
+    {
+     "tipo": "tremor",
+     "em": "bate"
+    }
+   ]
+  },
+  {
+   "img": "02.png",
+   "mov": "esquerda",
+   "fala": "Tito contou tudo para Noro. O prato. O pão ainda quente. Noro deu risada e disse que era rato.",
+   "sons": [
+    {
+     "som": "impacto",
+     "em": "contou"
+    },
+    {
+     "som": "timbal",
+     "em": "rato"
+    }
+   ],
+   "ambientes": [
+    "fogo"
+   ],
+   "efeitos": [
+    "brasas"
+   ],
+   "titulo": {
+    "linhas": [
+     [
+      "EPISÓDIO",
+      30
+     ],
+     [
+      "6",
+      56
+     ]
+    ]
+   }
+  },
+  {
+   "img": "03.png",
+   "mov": "aproxima",
+   "foco": [
+    0.5,
+    0.6
+   ],
+   "fala": "Só que rato não bate três vezes. Sempre na mesma hora. Sempre no mesmo lugar.",
+   "sons": [
+    {
+     "som": "batida",
+     "em": "três"
+    },
+    {
+     "som": "sino",
+     "em": "hora"
+    }
+   ],
+   "ambientes": [
+    "masmorra"
+   ],
+   "efeitos": [
+    "poeira"
+   ],
+   "golpes": [
+    {
+     "tipo": "tremor",
+     "em": "três"
+    }
+   ]
+  },
+  {
+   "img": "04.png",
+   "mov": "sobe",
+   "fala": "Naquela noite, Tito não levou o arco. Levou só uma vela. E foi escutar.",
+   "sons": [
+    {
+     "som": "rangido",
+     "em": "levou"
+    },
+    {
+     "som": "sussurro",
+     "em": "escutar"
+    }
+   ],
+   "ambientes": [
+    "masmorra",
+    "passos"
+   ],
+   "efeitos": [
+    "poeira"
+   ]
+  },
+  {
+   "img": "05.png",
+   "mov": "aproxima",
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "fala": "Um caçador conhece som de bicho. E conhece som de gente com raiva. Aquilo não era nenhum dos dois.",
+   "sons": [
+    {
+     "som": "coracao",
+     "em": "bicho"
+    },
+    {
+     "som": "timbal",
+     "em": "nenhum"
+    }
+   ],
+   "ambientes": [
+    "masmorra"
+   ],
+   "volume": 0.6
+  },
+  {
+   "img": "06.png",
+   "mov": "aproxima",
+   "foco": [
+    0.5,
+    0.6
+   ],
+   "fala": "Batia devagar. Parava. E esperava. Como quem chama numa porta que ninguém abre.",
+   "sons": [
+    {
+     "som": "batida",
+     "em": "Batia"
+    },
+    {
+     "som": "suspiro",
+     "em": "esperava"
+    }
+   ],
+   "ambientes": [
+    "masmorra"
+   ],
+   "efeitos": [
+    "poeira"
+   ],
+   "volume": 0.6
+  },
+  {
+   "img": "07.png",
+   "mov": "desce",
+   "fala": "Então Tito ajoelhou no chão. Encostou a mão na pedra. E teve medo de verdade.",
+   "sons": [
+    {
+     "som": "pedra",
+     "em": "ajoelhou"
+    },
+    {
+     "som": "coracao",
+     "em": "medo"
+    }
+   ],
+   "ambientes": [
+    "masmorra"
+   ],
+   "volume": 0.6
+  },
+  {
+   "img": "08.png",
+   "mov": "aproxima",
+   "foco": [
+    0.5,
+    0.55
+   ],
+   "fala": "Mesmo assim, fechou a mão e bateu. Uma. Duas. Três.",
+   "sons": [
+    {
+     "som": "impacto",
+     "em": "Uma"
+    },
+    {
+     "som": "impacto",
+     "em": "Duas"
+    },
+    {
+     "som": "impacto",
+     "em": "Três"
+    }
+   ],
+   "golpes": [
+    {
+     "tipo": "tremor",
+     "em": "Três"
+    }
+   ],
+   "ambientes": [
+    "masmorra"
+   ],
+   "volume": 0.4,
+   "depois": 0.9
+  },
+  {
+   "img": "09.png",
+   "mov": "parado",
+   "fala": "Silêncio. A luz da rachadura sumiu. Tito parou até de respirar.",
+   "sons": [
+    {
+     "som": "suspiro",
+     "em": "sumiu"
+    },
+    {
+     "som": "coracao",
+     "em": "respirar"
+    }
+   ],
+   "ambientes": [
+    "masmorra"
+   ],
+   "volume": 0.2,
+   "depois": 1.4
+  },
+  {
+   "img": "10.png",
+   "mov": "aproxima",
+   "foco": [
+    0.5,
+    0.62
+   ],
+   "fala": "E, lá de baixo, bem devagar, vieram três batidas de volta.",
+   "sons": [
+    {
+     "som": "batida",
+     "em": "três"
+    },
+    {
+     "som": "subida",
+     "em": "volta"
+    }
+   ],
+   "golpes": [
+    {
+     "tipo": "tremor",
+     "em": "três"
+    }
+   ],
+   "ambientes": [
+    "masmorra"
+   ],
+   "efeitos": [
+    "poeira"
+   ],
+   "volume": 0.4,
+   "depois": 1.0
+  },
+  {
+   "img": "11.png",
+   "mov": "aproxima",
+   "foco": [
+    0.5,
+    0.6
+   ],
+   "fala": "Tito encostou o rosto na rachadura. E ouviu uma voz. Rouca, fraca. Voz de gente.",
+   "sons": [
+    {
+     "som": "sussurro",
+     "em": "voz"
+    },
+    {
+     "som": "coracao",
+     "em": "gente"
+    }
+   ],
+   "ambientes": [
+    "masmorra"
+   ],
+   "volume": 0.4
+  },
+  {
+   "img": "12.png",
+   "mov": "aproxima",
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "fala": "Ela só disse uma palavra, como quem esperou a vida inteira para perguntar: pai?",
+   "sons": [
+    {
+     "som": "sussurro",
+     "em": "palavra"
+    },
+    {
+     "som": "boom",
+     "em": "pai"
+    }
+   ],
+   "ambientes": [
+    "masmorra"
+   ],
+   "volume": 0.3,
+   "depois": 1.4
+  },
+  {
+   "img": "13.png",
+   "mov": "afasta",
+   "fala": "Quem está debaixo do trono? Comenta o seu palpite. As melhores ideias entram na história.",
+   "sons": [
+    {
+     "som": "batida",
+     "em": "trono"
+    }
+   ],
+   "ambientes": [
+    "masmorra"
+   ],
+   "efeitos": [
+    "poeira"
+   ],
+   "depois": 0.9,
+   "saida": "preto"
+  }
+ ],
+ "montagem": "animacao do Claude"
+}
