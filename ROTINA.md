@@ -34,7 +34,7 @@ O dono da série não quer vídeo de receita pronta, com zoom em imagem parada. 
 7. Guardar o código em `animacao/<ep>.py`. O vídeo não vai para a Release (não há permissão): enviar para a biblioteca do vidIQ com `vidiq_video_upload` e `localFile`, rodando o comando que ele devolve, e guardar o `uploadId` em `estado.json` como `video_vidiq`. O vídeo antigo que está na Release do ep02 não deve ser usado.
 
 ## Etapa 4: conferir e postar (logo depois de animar)
-1. **Episódio de hoje para postar:** o mais antigo em `pronto`. Deixar o rascunho no vidIQ para as 21h10 de São Paulo e pedir o "pode postar". O vidIQ só aceita publicar depois que o dono vê o rascunho e aprova.
+1. **Episódio de hoje para postar:** o mais antigo em `pronto`. Criar o rascunho no vidIQ para as 21h10 de São Paulo, conferir e já agendar com `vidiq_social_post_publish`. O dono deu aprovação permanente em 30/12/2026 e não quer ser perguntado. Se o TikTok voltar com `deliveredAsDraft`, o vídeo foi para os rascunhos do app e não está público: não publicar de novo, e avisar o dono no celular com a legenda para ele colar.
 2. **Episódio novo:** conferir o vídeo animado e o `relatorio.json` da narração. Só vira `pronto` se passar em tudo:
    - 1080x1920, com áudio, entre 62 e 110 segundos;
    - toda fala com `igual` de 0,95 ou mais e `br` de 0,9 ou mais, lendo também o texto ouvido para ver se mudou o sentido;
