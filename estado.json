@@ -41,11 +41,13 @@
   "status": "agendado",
   "video_vidiq": "5291f9cf-7223-444f-af48-f1c58671df25",
   "planejado": "2026-12-31 21:10",
-  "rascunho_vidiq": "5523ef8c-ebd3-4d79-8513-db3bac19b7ed"
+  "rascunho_vidiq": "5523ef8c-ebd3-4d79-8513-db3bac19b7ed",
+  "youtube": "07iDht-uI-M"
  },
  "ep06": {
   "titulo": "Três batidas",
-  "status": "pedido",
-  "planejado": "2027-01-01 21:10"
+  "status": "pronto",
+  "planejado": "2027-01-01 21:10",
+  "video_vidiq": "f04b62c2-4877-4bb2-bf53-bf5f28877c7d"
  }
 }
