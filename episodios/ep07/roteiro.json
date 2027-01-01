@@ -1,0 +1,26 @@
+{
+ "musica": "sombria",
+ "minimo": 65,
+ "destaques": [
+  "mentira",
+  "rei",
+  "pai",
+  "vela"
+ ],
+ "montagem": "animacao do Claude",
+ "cenas": [
+  {"img": "01.png", "mov": "aproxima", "foco": [0.5, 0.5], "fala": "A voz debaixo do trono fez uma pergunta. E Tito respondeu com uma mentira.", "sons": [{"som": "sussurro", "em": "voz"}, {"som": "boom", "em": "mentira"}], "ambientes": ["masmorra"], "efeitos": ["poeira"]},
+  {"img": "02.png", "mov": "esquerda", "fala": "Ao ouvir aquela voz, ele correu. Atravessou a neve e foi acordar Noro. Tem uma pessoa presa lá embaixo!", "sons": [{"som": "coracao", "em": "correu"}, {"som": "impacto", "em": "acordar"}, {"som": "timbal", "em": "presa"}], "ambientes": ["vento", "passos"], "efeitos": ["neve"], "titulo": {"linhas": [["EPISÓDIO", 30], ["7", 56]]}},
+  {"img": "03.png", "mov": "aproxima", "foco": [0.6, 0.4], "fala": "Dessa vez, Noro não riu. Disse que era só o vento. E proibiu Tito de voltar naquele salão.", "sons": [{"som": "suspiro", "em": "riu"}, {"som": "timbal", "em": "proibiu"}], "ambientes": ["fogo"]},
+  {"img": "04.png", "mov": "sobe", "fala": "Tito prometeu que não voltava. Na noite seguinte, ele voltou.", "sons": [{"som": "rangido", "em": "seguinte"}, {"som": "boom", "em": "voltou"}], "ambientes": ["vento", "passos"], "efeitos": ["neve"]},
+  {"img": "05.png", "mov": "aproxima", "foco": [0.5, 0.6], "fala": "Bateu três vezes na pedra. A voz respondeu na hora: pai, é você?", "sons": [{"som": "batida", "em": "três"}, {"som": "sussurro", "em": "pai"}], "ambientes": ["masmorra"], "golpes": [{"tipo": "tremor", "em": "três"}], "efeitos": ["poeira"], "volume": 0.5},
+  {"img": "06.png", "mov": "aproxima", "foco": [0.5, 0.45], "fala": "Tito disse que era só um amigo. E perguntou: qual é o seu nome? Ninguém respondeu.", "sons": [{"som": "coracao", "em": "amigo"}, {"som": "suspiro", "em": "Ninguém"}], "ambientes": ["masmorra"], "volume": 0.5, "depois": 0.9},
+  {"img": "07.png", "mov": "aproxima", "foco": [0.5, 0.55], "fala": "A voz só falava do pai. Ele vinha toda noite e batia três vezes. Queria dizer: eu estou aqui.", "sons": [{"som": "batida", "em": "três"}, {"som": "coracao", "em": "aqui"}], "ambientes": ["masmorra"], "efeitos": ["poeira"], "volume": 0.6},
+  {"img": "08.png", "mov": "desce", "fala": "Até que, uma noite, o pai não veio mais. Tito contou os dias nos dedos. E gelou.", "sons": [{"som": "sino", "em": "noite"}, {"som": "coracao", "em": "gelou"}], "ambientes": ["masmorra"], "volume": 0.5},
+  {"img": "09.png", "mov": "aproxima", "foco": [0.5, 0.5], "fala": "Foi na mesma noite em que o rei morreu.", "sons": [{"som": "sino", "em": "noite"}, {"som": "boom", "em": "rei"}], "ambientes": ["vento"], "volume": 0.3, "depois": 1.4},
+  {"img": "10.png", "mov": "aproxima", "foco": [0.5, 0.55], "fala": "A voz perguntou de novo: cadê o meu pai? E a vela de Tito apagou.", "sons": [{"som": "sussurro", "em": "cadê"}, {"som": "suspiro", "em": "apagou"}], "ambientes": ["masmorra"], "golpes": [{"tipo": "apaga", "em": "apagou"}], "volume": 0.3, "depois": 0.9},
+  {"img": "11.png", "mov": "aproxima", "foco": [0.5, 0.42], "fala": "Ele abriu a boca para contar a verdade. Não conseguiu. Só disse: seu pai está viajando. Mas ele volta.", "sons": [{"som": "coracao", "em": "verdade"}, {"som": "timbal", "em": "viajando"}], "ambientes": ["masmorra"], "volume": 0.4, "depois": 0.8},
+  {"img": "12.png", "mov": "aproxima", "foco": [0.5, 0.6], "fala": "Lá embaixo, alguém riu baixinho, feliz. E a vela apagada acendeu sozinha.", "sons": [{"som": "sussurro", "em": "riu"}, {"som": "fogo_pega", "em": "acendeu"}, {"som": "subida", "em": "sozinha"}], "ambientes": ["masmorra"], "volume": 0.3, "depois": 1.2},
+  {"img": "13.png", "mov": "afasta", "fala": "Você contaria a verdade ou deixaria a mentira? Comenta. As melhores ideias entram na história.", "sons": [{"som": "batida", "em": "mentira"}], "ambientes": ["masmorra"], "efeitos": ["poeira"], "depois": 0.9, "saida": "preto"}
+ ]
+}
