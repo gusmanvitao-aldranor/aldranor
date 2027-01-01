@@ -38,17 +38,21 @@
  },
  "ep05": {
   "titulo": "O muro ouviu",
-  "status": "agendado",
+  "status": "postado",
   "video_vidiq": "5291f9cf-7223-444f-af48-f1c58671df25",
   "planejado": "2026-12-31 21:10",
   "rascunho_vidiq": "5523ef8c-ebd3-4d79-8513-db3bac19b7ed",
-  "youtube": "07iDht-uI-M"
+  "youtube": "07iDht-uI-M",
+  "instagram": "https://www.instagram.com/reel/Dhoe3wsB0jV/",
+  "tiktok": "rascunho no app do TikTok, falta o dono finalizar"
  },
  "ep06": {
   "titulo": "Três batidas",
-  "status": "pronto",
+  "status": "agendado",
   "planejado": "2027-01-01 21:10",
-  "video_vidiq": "f04b62c2-4877-4bb2-bf53-bf5f28877c7d"
+  "video_vidiq": "f04b62c2-4877-4bb2-bf53-bf5f28877c7d",
+  "rascunho_vidiq": "c95cf308-04f3-4175-994f-57f34e9777e8",
+  "youtube": "r3HchKzvGTA"
  },
  "ep07": {
   "titulo": "A mentira",
