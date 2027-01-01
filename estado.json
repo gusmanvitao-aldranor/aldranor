@@ -56,7 +56,9 @@
  },
  "ep07": {
   "titulo": "A mentira",
-  "status": "pedido",
-  "planejado": "2027-01-02 21:10"
+  "status": "pronto",
+  "planejado": "2027-01-02 21:10",
+  "video_vidiq": "38c6321a-90fa-480a-a40e-48eba8fa846b",
+  "narracao": "gravada com motor/gravar.py na sessão do Claude; no GitHub a gravação passou de 2 horas e foi cancelada"
  }
 }
